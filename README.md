@@ -8,7 +8,7 @@ A Python desktop application that helps students learn programming concepts, pra
 
 ## Demonstration video
 
-_Video demonstration: [add video link here before submission]_
+_Video demonstration: https://youtu.be/ggf9ErK70Sk
 
 ## What it does
 
