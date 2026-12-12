@@ -1,0 +1,21 @@
+# Virtual environments and Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+coach.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.swap
+*.swp
