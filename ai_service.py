@@ -1,7 +1,7 @@
 # CIS 117 Final Project - AI Coding Practice Coach
 # Maksim Lukoianov
 # Connects to Gemini and generates Python lessons and quizzes.
-"""Handle Gemini API requests without putting API code in the GUI."""
+"""Handle Gemini API requests."""
 
 import json
 import os
@@ -17,7 +17,7 @@ class AIServiceError(Exception):
 
 
 def load_api_key() -> str:
-    """Read the private key from the environment or the project's .env file."""
+    """Read the private key from .env file."""
     key: str = os.getenv("GEMINI_API_KEY", "").strip()
     if key:
         return key

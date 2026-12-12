@@ -15,7 +15,7 @@ class Database:
     """Create the database, save quiz attempts, and retrieve their history."""
 
     def __init__(self, filename: str = "") -> None:
-        """Use a database in the project folder unless a path is supplied."""
+        """Use a database in the project folder."""
         if filename:
             self.filename: str = filename
         else:
