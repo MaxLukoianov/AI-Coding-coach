@@ -4,11 +4,9 @@
 
 A Python desktop application that helps students learn programming concepts, practice with AI-generated multiple-choice questions, and review their progress.
 
-## Demo
-
 ## Demonstration video
 
-_Video demonstration: https://youtu.be/ggf9ErK70Sk
+Video demonstration: https://youtu.be/ggf9ErK70Sk
 
 ## What it does
 
